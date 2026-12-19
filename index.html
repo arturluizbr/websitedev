@@ -109,7 +109,12 @@ footer strong{color:#fff}
 <section id="orcamento">
 <h2>Peça seu orçamento</h2>
 <p class="sub">Preencha e envie: sua mensagem chega direto no meu e-mail e eu respondo com o orçamento fechado.</p>
-<form action="mailto:contato@arturluiz.com" method="post" enctype="text/plain">
+<form action="https://formsubmit.co/contato@arturluiz.com" method="POST">
+<input type="hidden" name="_subject" value="[Site] Pedido de orçamento">
+<input type="hidden" name="_captcha" value="true">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_next" value="https://arturluizbr.github.io/websitedev/obrigado.html">
+<input type="text" name="_honey" style="display:none">
 <label for="nome">Seu nome</label>
 <input id="nome" name="Nome" required>
 <label for="contato">Seu e-mail ou WhatsApp</label>
