@@ -109,12 +109,12 @@ footer strong{color:#fff}
 <section id="orcamento">
 <h2>Peça seu orçamento</h2>
 <p class="sub">Preencha e envie: sua mensagem chega direto no meu e-mail e eu respondo com o orçamento fechado.</p>
-<form action="https://formsubmit.co/artur@arturluiz.com.br" method="POST">
-<input type="hidden" name="_subject" value="[Site] Pedido de orçamento">
-<input type="hidden" name="_captcha" value="true">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_next" value="https://arturluizbr.github.io/websitedev/obrigado.html">
-<input type="text" name="_honey" style="display:none">
+<form action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="91188c5f-f0b9-485b-b99c-599350cff1a3">
+<input type="hidden" name="subject" value="[Site] Pedido de orçamento">
+<input type="hidden" name="from_name" value="Site Artur Oliveira Criação de Sites">
+<input type="hidden" name="redirect" value="https://arturluizbr.github.io/websitedev/obrigado.html">
+<input type="checkbox" name="botcheck" style="display:none">
 <label for="nome">Seu nome</label>
 <input id="nome" name="Nome" required>
 <label for="contato">Seu e-mail ou WhatsApp</label>
@@ -145,6 +145,7 @@ footer strong{color:#fff}
 </select>
 <label for="msg">Conte um pouco do seu projeto</label>
 <textarea id="msg" name="Mensagem" rows="4"></textarea>
+<div class="h-captcha" data-captcha="true" style="margin-top:22px"></div>
 <button type="submit">Enviar pedido de orçamento</button>
 </form>
 </section>
@@ -154,5 +155,6 @@ footer strong{color:#fff}
 Salvador, Bahia · Atendimento online para todo o Brasil<br>
 <a href="https://www.facebook.com/arturoliveirasites" style="color:#ffd500">facebook.com/arturoliveirasites</a>
 </footer>
+<script src="https://web3forms.com/client/script.js" async defer></script>
 </body>
 </html>
