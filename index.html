@@ -243,6 +243,27 @@ section{overflow:hidden}
 .trabalhos{gap:30px}
 .servico{box-shadow:0 24px 54px rgba(11,42,107,.10)}
 @media(max-width:900px){section .wrap{padding-left:24px}section::before{font-size:4.4rem;top:18px}}
+</style><style>
+/* VARIEDADE: cada seção com geometria própria */
+#servicos{background:linear-gradient(180deg,transparent,rgba(255,213,0,.13) 18%,rgba(255,213,0,.13) 82%,transparent)}
+#sobre{background:linear-gradient(105deg,rgba(23,68,158,.09) 0 46%,transparent 46%)}
+#faq .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:start}
+#faq h2{position:sticky;top:120px}
+#faq details{border:2px solid var(--linha);border-radius:22px;padding:6px 26px;margin-bottom:16px;background:#fff}
+#faq details[open]{border-color:var(--amarelo);transform:rotate(-.4deg)}
+.trabalho{border-radius:14px 64px 14px 64px}
+.trabalho:nth-child(2){border-radius:64px 14px 64px 14px}
+.trabalho:nth-child(3){border-radius:50% 14px 14px 14px/38% 14px 14px 14px}
+.trabalho:nth-child(4){border-radius:14px}
+.servico{border-radius:90px 26px 26px 90px}
+.servico:nth-child(even){border-radius:26px 90px 90px 26px}
+.comp.ruim{clip-path:polygon(0 0,100% 4%,100% 100%,0 96%)}
+.comp.bom{clip-path:polygon(0 4%,100% 0,100% 96%,0 100%)}
+.etapa .n{-webkit-text-stroke:2px var(--amarelo);color:transparent}
+.casa{clip-path:polygon(0 3%,100% 0,100% 97%,0 100%)}
+form{border-radius:14px 70px 14px 14px}
+footer{background:linear-gradient(180deg,var(--azul-escuro),#061a45)}
+@media(max-width:900px){#faq .wrap{grid-template-columns:1fr}#faq h2{position:static}}
 </style></head>
 <body>
 <nav><div class="wrap">
