@@ -1,16 +1,96 @@
 <!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Casa do Sabor | Restaurante no Rio Vermelho, Salvador</title>
-<style>body{font-family:Georgia,serif;margin:0;color:#2b1a12;background:#fff8f0}nav{background:#3d1d0e;color:#ffe8d6;padding:16px 24px;display:flex;justify-content:space-between}nav strong{font-size:1.3rem}nav a{color:#ffe8d6;text-decoration:none;margin-left:18px;font-family:sans-serif;font-weight:600}header{background:linear-gradient(135deg,#7a2e0e,#c2511c);color:#fff;padding:76px 20px;text-align:center}h1{font-size:2.8rem;margin:0}header p{color:#ffe8d6;max-width:620px;margin:16px auto;font-family:sans-serif}.btn{display:inline-block;background:#ffb703;color:#3d1d0e;padding:14px 30px;border-radius:999px;font-weight:bold;text-decoration:none;font-family:sans-serif}section{max-width:920px;margin:auto;padding:56px 20px}h2{color:#7a2e0e}.prato{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px dashed #e0c3a8;font-family:sans-serif}.prato b{color:#c2511c;white-space:nowrap}footer{background:#3d1d0e;color:#ffe8d6;text-align:center;padding:32px;font-family:sans-serif}.exemplo{background:#fff3cd;color:#664d03;text-align:center;padding:10px;font-family:sans-serif;font-size:.9rem}</style></head>
-<body><div class="exemplo">Site de exemplo criado por Artur Oliveira Criação de Sites</div>
-<nav><strong>Casa do Sabor</strong><div><a href="#cardapio">Cardápio</a><a href="#sobre">Sobre</a><a href="#reserva">Reserva</a></div></nav>
-<header><h1>Sabor da Bahia, feito com calma</h1><p>Moquecas, frutos do mar e clássicos baianos no coração do Rio Vermelho, com vista para o mar e música ao vivo aos fins de semana.</p>
-<a class="btn" href="#reserva">Reservar mesa</a></header>
-<section id="cardapio"><h2>Destaques do cardápio</h2>
-<div class="prato"><span><strong>Moqueca de camarão</strong><br>Para duas pessoas, com pirão e arroz branco</span><b>R$ 139</b></div>
-<div class="prato"><span><strong>Bobó de camarão</strong><br>Receita da casa, com farofa de dendê</span><b>R$ 89</b></div>
-<div class="prato"><span><strong>Peixe grelhado da estação</strong><br>Com legumes da feira e molho de maracujá</span><b>R$ 79</b></div>
-<div class="prato"><span><strong>Acarajé completo</strong><br>Vatapá, caruru, camarão seco e vinagrete</span><b>R$ 25</b></div></section>
-<section id="sobre"><h2>Sobre nós</h2><p>Desde 2012 servindo a culinária baiana com ingredientes de produtores locais e receitas de família.</p></section>
-<section id="reserva"><h2>Reserva</h2><p>Largo da Mariquita, Rio Vermelho, Salvador, BA · Todos os dias, das 11h às 23h.</p>
-<a class="btn" href="mailto:reservas@casadosabor.exemplo">Reservar pelo e-mail</a></section>
-<footer>Casa do Sabor · Rio Vermelho, Salvador, BA</footer></body></html>
+<title>Casa do Sabor | Restaurante Baiano no Rio Vermelho, Salvador</title>
+<meta name="description" content="Restaurante de comida baiana no Rio Vermelho, Salvador: moquecas, frutos do mar e música ao vivo. Reserve sua mesa.">
+<style>
+*{box-sizing:border-box}body{font-family:'Segoe UI',system-ui,sans-serif;margin:0;color:#2b1a12;background:#fff8f0;line-height:1.6}
+.exemplo{background:#fff3cd;color:#664d03;text-align:center;padding:10px;font-size:.9rem}
+nav{background:#3d1d0e;color:#ffe8d6;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0}
+nav strong{font-family:Georgia,serif;font-size:1.35rem}nav a{color:#ffe8d6;text-decoration:none;margin-left:18px;font-weight:600}
+nav .btn{margin-left:22px}
+header{background:linear-gradient(150deg,#4a1f08,#7a2e0e 55%,#c2511c);color:#fff;padding:80px 20px 68px;text-align:center}
+.wrap{max-width:1020px;margin:auto;padding:0 20px}
+.selo{display:inline-block;border:1px solid #ffb703;color:#ffd166;border-radius:999px;padding:6px 18px;font-size:.88rem;letter-spacing:.05em;text-transform:uppercase}
+h1{font-family:Georgia,serif;font-size:3rem;line-height:1.12;margin:20px auto 14px;max-width:760px}
+header p{color:#ffe8d6;max-width:620px;margin:auto;font-size:1.12rem}
+.cta{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:32px;align-items:center}
+.btn{display:inline-block;padding:15px 34px;border-radius:999px;font-weight:800;text-decoration:none;background:#ffb703;color:#3d1d0e}
+.btn-linha{background:transparent;border:2px solid #ffcf99;color:#fff}
+.avaliacao{font-weight:700;color:#fff}
+section{padding:64px 0}h2{font-family:Georgia,serif;color:#7a2e0e;font-size:2.1rem;margin:0 0 8px}
+.sub{color:#6b4a36;max-width:700px}
+.destaques{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:34px}
+.prato-card{background:#fff;border-radius:18px;padding:28px;box-shadow:0 8px 26px rgba(122,46,14,.12)}
+.prato-card .emoji{font-size:2.4rem}.prato-card h3{margin:10px 0 6px;color:#7a2e0e}
+.prato-card b{color:#c2511c;font-size:1.25rem}
+.cardapio{background:#fff;border-radius:18px;padding:10px 30px;margin-top:30px;box-shadow:0 8px 26px rgba(122,46,14,.10)}
+.item{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px dashed #e8cdb2}
+.item:last-child{border-bottom:none}.item b{color:#c2511c;white-space:nowrap}
+.item small{color:#6b4a36;display:block}
+.experiencia{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:34px}
+.exp{background:#3d1d0e;color:#ffe8d6;border-radius:16px;padding:26px}.exp b{color:#ffb703;display:block;margin-bottom:6px;font-size:1.05rem}
+.depo{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:34px}
+.depo div{background:#fff;border-radius:16px;padding:26px;box-shadow:0 8px 26px rgba(122,46,14,.10);font-style:italic;color:#4a3222}
+.depo b{display:block;margin-top:12px;font-style:normal;color:#7a2e0e}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:30px}
+.info div{background:#fff;border-radius:16px;padding:26px;box-shadow:0 8px 26px rgba(122,46,14,.10)}
+.info b{color:#7a2e0e;display:block;margin-bottom:6px}
+.final{background:#3d1d0e;color:#fff;text-align:center;padding:72px 20px}.final h2{color:#fff}.final p{color:#ffe8d6;max-width:560px;margin:10px auto 28px}
+footer{background:#2a1206;color:#d9b48f;text-align:center;padding:30px;font-size:.92rem}
+.whats{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;font-weight:800;padding:14px 22px;border-radius:999px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+</style></head><body>
+<div class="exemplo">Site de exemplo criado por Artur Oliveira Criação de Sites</div>
+<nav><strong>Casa do Sabor</strong><div><a href="#cardapio">Cardápio</a><a href="#experiencia">A casa</a><a href="#visite">Como chegar</a><a class="btn" href="#reserva">Reservar mesa</a></div></nav>
+<header><div class="wrap">
+<span class="selo">Cozinha baiana · Rio Vermelho, Salvador</span>
+<h1>A moqueca que virou parada obrigatória no Rio Vermelho</h1>
+<p>Frutos do mar frescos, dendê na medida e aquele pôr do sol com música ao vivo. Desde 2012, servindo a Bahia com receita de família.</p>
+<div class="cta"><a class="btn" href="#reserva">Reservar minha mesa</a><a class="btn btn-linha" href="#cardapio">Ver o cardápio</a><span class="avaliacao">★ 4,8 · +2.300 avaliações</span></div>
+</div></header>
+
+<section><div class="wrap">
+<h2>Os queridinhos da casa</h2><p class="sub">Os pratos que fazem fila na porta no fim de semana.</p>
+<div class="destaques">
+<div class="prato-card"><div class="emoji">🦐</div><h3>Moqueca de camarão</h3><p>Para duas pessoas, com pirão, arroz branco e farofa de dendê.</p><b>R$ 139</b></div>
+<div class="prato-card"><div class="emoji">🐟</div><h3>Peixe grelhado da estação</h3><p>Com legumes da feira de São Joaquim e molho de maracujá.</p><b>R$ 79</b></div>
+<div class="prato-card"><div class="emoji">🌶️</div><h3>Acarajé completo</h3><p>Vatapá, caruru, camarão seco e vinagrete, quente ou frio.</p><b>R$ 25</b></div>
+</div></div></section>
+
+<section style="background:#ffedd5;padding-top:56px" id="cardapio"><div class="wrap">
+<h2>Cardápio</h2><p class="sub">Preços transparentes, sem surpresa na conta. Taxa de serviço opcional.</p>
+<div class="cardapio">
+<div class="item"><span><strong>Bobó de camarão</strong><small>Receita da casa, com arroz branco</small></span><b>R$ 89</b></div>
+<div class="item"><span><strong>Moqueca mista</strong><small>Peixe, camarão e polvo, para duas pessoas</small></span><b>R$ 159</b></div>
+<div class="item"><span><strong>Arroz de polvo</strong><small>Polvo macio, páprica defumada e coentro</small></span><b>R$ 95</b></div>
+<div class="item"><span><strong>Escondidinho de carne seca</strong><small>Com queijo coalho gratinado</small></span><b>R$ 65</b></div>
+<div class="item"><span><strong>Cocada mole com sorvete</strong><small>Sobremesa da casa</small></span><b>R$ 28</b></div>
+<div class="item"><span><strong>Caipirinha de seriguela</strong><small>Fruta da estação, cachaça artesanal</small></span><b>R$ 32</b></div>
+</div></div></section>
+
+<section id="experiencia"><div class="wrap">
+<h2>Mais que comida, uma experiência</h2>
+<div class="experiencia">
+<div class="exp"><b>Música ao vivo</b>Sexta a domingo, do samba de roda à MPB, sem couvert artístico no almoço.</div>
+<div class="exp"><b>Vista para o mar</b>Varanda de frente para a orla do Rio Vermelho, perfeita para o pôr do sol.</div>
+<div class="exp"><b>Grupos e eventos</b>Salão para até 60 pessoas, com menu fechado para aniversários e empresas.</div>
+<div class="exp"><b>Delivery próprio</b>Peça pelo WhatsApp e receba em casa nos bairros vizinhos.</div>
+</div>
+<div class="depo">
+<div>“A melhor moqueca que comi em Salvador. Atendimento acolhedor e preço justo pelo tamanho das porções.”<b>— Avaliação de cliente, 2026</b></div>
+<div>“Viemos pelo pôr do sol e voltamos pela comida. O bobó é inesquecível.”<b>— Casal de turistas, São Paulo</b></div>
+<div>“Comemorei meu aniversário com 40 pessoas e foi tudo impecável, do menu ao atendimento.”<b>— Cliente de eventos</b></div>
+</div></div></section>
+
+<section style="padding-top:0" id="visite"><div class="wrap">
+<h2>Visite a casa</h2>
+<div class="info">
+<div><b>Endereço</b>Largo da Mariquita, Rio Vermelho, Salvador, BA</div>
+<div><b>Horários</b>Todos os dias, das 11h às 23h. Cozinha até às 22h30.</div>
+<div><b>Estacionamento</b>Convênio com estacionamento ao lado, com desconto para clientes.</div>
+</div></div></section>
+
+<div class="final" id="reserva"><h2>Garanta sua mesa no pôr do sol</h2>
+<p>Fins de semana lotam rápido. Reserve pelo e-mail ou WhatsApp e chegue sem fila.</p>
+<a class="btn" href="mailto:reservas@casadosabor.exemplo">Reservar pelo e-mail</a></div>
+<footer>Casa do Sabor · Rio Vermelho, Salvador, BA · Desde 2012</footer>
+<a class="whats" href="#reserva">WhatsApp</a>
+</body></html>
