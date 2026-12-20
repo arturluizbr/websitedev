@@ -32,6 +32,30 @@ summary{font-weight:700;color:#0b5e78;cursor:pointer}
 .final{background:#0b4a5e;color:#fff;text-align:center;padding:70px 20px}.final h2{color:#fff}.final p{color:#cdeef7;max-width:560px;margin:10px auto 28px}
 footer{background:#07303e;color:#9fd3e4;text-align:center;padding:30px;font-size:.92rem}
 .whats{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;font-weight:800;padding:14px 22px;border-radius:999px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+</style><style>
+/* identidade estrutural: clínica clara e arejada */
+body{background:#ffffff}
+.wrap{max-width:900px}
+header{text-align:center;border-radius:0 0 90px 90px;padding:84px 20px 76px}
+header p{margin-left:auto;margin-right:auto}
+.cta{justify-content:center}
+section{padding:76px 0}
+h2{text-align:center;font-size:2.2rem}
+.sub{text-align:center;margin-left:auto;margin-right:auto}
+.cards{grid-template-columns:1fr;gap:18px;max-width:760px;margin-left:auto;margin-right:auto}
+.card{display:grid;grid-template-columns:74px 1fr;column-gap:20px;align-items:center;padding:26px 32px;border:2px solid #d9f1f8;box-shadow:none}
+.card:nth-child(even){margin-left:56px;border-color:#ffe9b8}
+.card:nth-child(odd){margin-right:56px}
+.card>div:first-child{grid-row:span 3;width:74px;height:74px;border-radius:50%;background:#e6f6fb;display:flex;align-items:center;justify-content:center}
+.card h3,.card p{margin:2px 0}
+.diferenciais{grid-template-columns:1fr 1fr}
+.dif{border-radius:34px;text-align:center;padding:32px 24px}
+.convenios{border:2px dashed #35b6d9;box-shadow:none;border-radius:34px}
+.depo div{border-radius:34px 34px 34px 8px;box-shadow:none;background:#f2fafc}
+details{border:2px solid #d9f1f8;box-shadow:none;border-radius:999px;padding:16px 30px}
+details[open]{border-radius:28px}
+.final{border-radius:90px 90px 0 0}
+@media(max-width:640px){.card:nth-child(even),.card:nth-child(odd){margin-left:0;margin-right:0}.diferenciais{grid-template-columns:1fr}}
 </style></head><body>
 <div class="exemplo">Site de exemplo criado por Artur Oliveira Criação de Sites</div>
 <nav><strong>Sorriso Prime</strong><div><a href="#servicos">Serviços</a><a href="#diferenciais">Diferenciais</a><a href="#depoimentos">Pacientes</a><a class="btn" href="#contato">Agendar avaliação</a></div></nav>
@@ -110,7 +134,7 @@ footer{background:#07303e;color:#9fd3e4;text-align:center;padding:30px;font-size
 <p id="guia-texto"></p></div></div>
 <script>
 (function(){
-var falas=["Oi, eu sou o Artur! Site de clínica é organizado pelo tratamento, porque é assim que o paciente pesquisa no Google: implante, aparelho, clareamento. E a nota de avaliação aparece logo no topo.", "Cada tratamento com explicação simples e parcelamento visível. A pergunta número um do paciente é quanto custa e se parcela.", "Diferenciais que decidem a escolha: urgência no mesmo dia, horário estendido, estacionamento e a lista de convênios, que evita dezenas de mensagens por semana.", "Depoimentos por perfil de paciente, idosa, mãe, jovem, para cada visitante se reconhecer em um deles.", "A equipe aparece com foto, especialidade e número do CRO, como pede o conselho de odontologia. O paciente quer ver o rosto de quem vai atender.", "FAQ com avaliação gratuita, parcelamento e urgência: as três dúvidas que mais chegam no WhatsApp da recepção.", "Fechamento com endereço, horário e botão de agendar. O caminho do paciente é: tratamento, convênio, endereço, WhatsApp."];
+var falas=["Oi, eu sou o Artur! Site de clínica é <b>organizado pelo tratamento</b>, porque é assim que o paciente pesquisa no Google: implante, aparelho, clareamento. E a <b>nota de avaliação</b> aparece logo no topo.", "Cada tratamento com explicação simples e <b>parcelamento visível</b>. A pergunta número um do paciente é quanto custa e se parcela.", "Diferenciais que decidem a escolha: <b>urgência no mesmo dia</b>, horário estendido, estacionamento e a <b>lista de convênios</b>, que evita dezenas de mensagens por semana.", "Depoimentos por perfil de paciente, idosa, mãe, jovem, para cada visitante <b>se reconhecer</b> em um deles.", "A equipe aparece com foto, <b>especialidade e número do CRO</b>, como pede o conselho de odontologia. O paciente quer ver o rosto de quem vai atender.", "FAQ com avaliação gratuita, parcelamento e urgência: as <b>três dúvidas que mais chegam</b> no WhatsApp da recepção.", "Fechamento com endereço, horário e botão de agendar. O caminho do paciente é: <b>tratamento, convênio, endereço, WhatsApp</b>."];
 var secoes=[document.querySelector('header')].concat(Array.prototype.slice.call(document.querySelectorAll('section, .final')));
 var texto=document.getElementById('guia-texto');
 var atual=-1;

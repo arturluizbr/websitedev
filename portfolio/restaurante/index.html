@@ -37,6 +37,30 @@ section{padding:64px 0}h2{font-family:Georgia,serif;color:#7a2e0e;font-size:2.1r
 .final{background:#3d1d0e;color:#fff;text-align:center;padding:72px 20px}.final h2{color:#fff}.final p{color:#ffe8d6;max-width:560px;margin:10px auto 28px}
 footer{background:#2a1206;color:#d9b48f;text-align:center;padding:30px;font-size:.92rem}
 .whats{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;font-weight:800;padding:14px 22px;border-radius:999px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+</style><style>
+/* identidade estrutural: menu impresso de casa baiana */
+body{background:#2a1206}
+.wrap{max-width:860px}
+nav{background:#2a1206;border-bottom:1px solid #7a2e0e}
+header{background:radial-gradient(circle at 50% 0%,#7a2e0e,#3d1d0e 70%);padding:84px 20px 72px}
+section{background:#fff8f0}
+section:nth-of-type(even){background:#ffedd5}
+h2{text-align:center;font-size:2.3rem}
+h2::before,h2::after{content:" ❦ ";color:#c2511c;font-size:1.3rem;vertical-align:middle}
+.sub{text-align:center;margin-left:auto;margin-right:auto}
+.destaques{grid-template-columns:1fr;gap:0;max-width:680px;margin-left:auto;margin-right:auto}
+.prato-card{background:transparent;box-shadow:none;border-radius:0;border-bottom:1px dashed #d9a05b;padding:26px 10px}
+.cardapio{background:#3d1d0e;color:#ffe8d6;border:3px double #ffb703;border-radius:6px;padding:16px 34px}
+.cardapio .item{border-bottom:1px dotted #7a5a3a}
+.cardapio .item small{color:#d9b48f}
+.cardapio .item b{color:#ffb703;font-family:Georgia,serif;font-size:1.15rem}
+.experiencia{grid-template-columns:1fr 1fr}
+.exp{background:transparent;color:#4a3222;border:1px solid #d9a05b;border-radius:6px;text-align:center}
+.exp b{color:#7a2e0e;font-family:Georgia,serif}
+.depo div{background:transparent;box-shadow:none;border-top:3px double #c2511c;border-radius:0;text-align:center}
+.info div{background:transparent;box-shadow:none;border:1px dashed #d9a05b;border-radius:6px;text-align:center}
+.final{background:#2a1206;border-top:3px double #ffb703}
+@media(max-width:640px){.experiencia{grid-template-columns:1fr}}
 </style></head><body>
 <div class="exemplo">Site de exemplo criado por Artur Oliveira Criação de Sites</div>
 <nav><strong>Casa do Sabor</strong><div><a href="#cardapio">Cardápio</a><a href="#experiencia">A casa</a><a href="#visite">Como chegar</a><a class="btn" href="#reserva">Reservar mesa</a></div></nav>
@@ -117,7 +141,7 @@ footer{background:#2a1206;color:#d9b48f;text-align:center;padding:30px;font-size
 <p id="guia-texto"></p></div></div>
 <script>
 (function(){
-var falas=["Oi, eu sou o Artur! Site de restaurante precisa responder em segundos: o que serve, quanto custa, se está aberto e como reservar. Por isso o prato carro-chefe vira a manchete, com a nota de avaliação ao lado.", "Os queridinhos da casa primeiro, com preço. Cliente escolhe restaurante pelos olhos e pelo bolso.", "Cardápio em texto na própria página, nunca em PDF: abre rápido no celular de quem está com fome e o Google lê os pratos e preços nas buscas.", "Experiência e avaliações: música ao vivo, vista, eventos e delivery. É o que transforma um almoço em programa e justifica escolher esta casa e não a vizinha.", "Endereço, horário e estacionamento bem visíveis, e fechamento com reserva e urgência do fim de semana. Quem decide rápido precisa do botão na mão."];
+var falas=["Oi, eu sou o Artur! Site de restaurante precisa <b>responder em segundos</b>: o que serve, quanto custa, se está aberto e como reservar. Por isso o <b>prato carro-chefe</b> vira a manchete, com a <b>nota de avaliação</b> ao lado.", "Os queridinhos da casa primeiro, <b>com preço</b>. Cliente escolhe restaurante pelos olhos e pelo bolso.", "<b>Cardápio em texto</b> na própria página, <b>nunca em PDF</b>: abre rápido no celular de quem está com fome e o <b>Google lê os pratos e preços</b> nas buscas.", "Experiência e avaliações: música ao vivo, vista, eventos e delivery. É o que <b>transforma um almoço em programa</b> e justifica escolher esta casa e não a vizinha.", "<b>Endereço, horário e estacionamento</b> bem visíveis, e fechamento com <b>reserva e urgência</b> do fim de semana. Quem decide rápido precisa do botão na mão."];
 var secoes=[document.querySelector('header')].concat(Array.prototype.slice.call(document.querySelectorAll('section, .final')));
 var texto=document.getElementById('guia-texto');
 var atual=-1;
