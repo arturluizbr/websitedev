@@ -7,7 +7,7 @@
 nav{background:#fff;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 14px rgba(23,48,58,.08);position:sticky;top:0}
 nav strong{color:#0e7c9c;font-size:1.3rem}nav a{color:#17303a;text-decoration:none;margin-left:18px;font-weight:600}
 nav .btn{margin-left:22px}
-header{background:linear-gradient(140deg,#0b5e78,#0e7c9c 55%,#35b6d9);color:#fff;padding:76px 20px 64px}
+header{background:radial-gradient(circle at 85% 18%,rgba(255,255,255,.22) 0 90px,transparent 91px),radial-gradient(circle at 92% 60%,rgba(255,255,255,.14) 0 54px,transparent 55px),linear-gradient(140deg,#0b5e78,#0e7c9c 55%,#35b6d9);color:#fff;padding:76px 20px 64px;border-radius:0 0 48px 48px}
 .wrap{max-width:1040px;margin:auto;padding:0 20px}
 .selo{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:6px 18px;font-size:.88rem}
 h1{font-size:2.8rem;line-height:1.12;margin:20px 0 14px}header p{color:#e0f6fd;max-width:640px;font-size:1.1rem}
@@ -15,10 +15,10 @@ h1{font-size:2.8rem;line-height:1.12;margin:20px 0 14px}header p{color:#e0f6fd;m
 .btn{display:inline-block;padding:15px 32px;border-radius:999px;font-weight:800;text-decoration:none;background:#ffb703;color:#17303a}
 .btn-linha{background:transparent;border:2px solid #bfeaf7;color:#fff}
 .avaliacao{color:#fff;font-weight:700}
-section{padding:64px 0}h2{color:#0b5e78;font-size:2rem;margin:0 0 8px}
+section{padding:64px 0}#diferenciais{background-image:radial-gradient(circle at 12% 22%,rgba(14,124,156,.14) 0 26px,transparent 27px),radial-gradient(circle at 88% 70%,rgba(53,182,217,.16) 0 38px,transparent 39px),radial-gradient(circle at 70% 14%,rgba(14,124,156,.10) 0 16px,transparent 17px)}h2{color:#0b5e78;font-size:2rem;margin:0 0 8px}
 .sub{color:#4a6570;max-width:700px}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;margin-top:34px}
-.card{background:#fff;border-radius:16px;padding:28px;box-shadow:0 6px 24px rgba(14,124,156,.10)}
+.card{background:#fff;border-radius:28px 28px 28px 6px;padding:28px;box-shadow:0 6px 24px rgba(14,124,156,.10)}
 .card h3{color:#0b5e78;margin:0 0 8px}.card .parcela{font-weight:800;color:#0e7c9c}
 .diferenciais{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:34px}
 .dif{background:#0b5e78;color:#d8f3fb;border-radius:16px;padding:26px}.dif b{color:#fff;display:block;margin-bottom:6px;font-size:1.05rem}
@@ -36,19 +36,23 @@ footer{background:#07303e;color:#9fd3e4;text-align:center;padding:30px;font-size
 <div class="exemplo">Site de exemplo criado por Artur Oliveira Criação de Sites</div>
 <nav><strong>Sorriso Prime</strong><div><a href="#servicos">Serviços</a><a href="#diferenciais">Diferenciais</a><a href="#depoimentos">Pacientes</a><a class="btn" href="#contato">Agendar avaliação</a></div></nav>
 <header><div class="wrap">
-<span class="selo">Clínica odontológica · Pituba, Salvador</span>
+<svg viewBox="0 0 120 120" style="width:110px" aria-hidden="true">
+<path d="M60 18 C46 6 22 10 18 30 C14 50 26 62 30 84 C33 100 44 104 49 92 C53 82 55 70 60 70 C65 70 67 82 71 92 C76 104 87 100 90 84 C94 62 106 50 102 30 C98 10 74 6 60 18 Z" fill="#fff"/>
+<circle cx="44" cy="42" r="4" fill="#0e7c9c"/><circle cx="76" cy="42" r="4" fill="#0e7c9c"/>
+<path d="M46 56 Q60 68 74 56" stroke="#0e7c9c" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M96 14 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3 Z" fill="#ffb703"/></svg><br><span class="selo">Clínica odontológica · Pituba, Salvador</span>
 <h1>Volte a sorrir sem medo, com tratamento no seu ritmo</h1>
 <p>Implantes, aparelho e estética com planejamento digital, parcelamento facilitado e uma equipe que explica tudo antes de começar.</p>
 <div class="cta"><a class="btn" href="#contato">Agendar avaliação</a><span class="avaliacao">★ 4,9 · +1.200 avaliações de pacientes</span></div>
-</div></header>
+</div></header><svg viewBox="0 0 1440 70" preserveAspectRatio="none" style="display:block;width:100%;height:56px;margin-top:-1px"><path d="M0,0 L1440,0 L1440,18 C1080,66 360,66 0,18 Z" fill="#35b6d9" opacity=".55"/><path d="M0,0 L1440,0 L1440,8 C1080,52 360,52 0,8 Z" fill="#0e7c9c"/></svg>
 
 <section id="servicos"><div class="wrap">
 <h2>Nossos tratamentos</h2><p class="sub">Orçamento fechado antes do início, sem surpresa no meio do tratamento.</p>
 <div class="cards">
-<div class="card"><h3>Implantes dentários</h3><p>Planejamento digital e cirurgia guiada para uma recuperação mais rápida.</p><p class="parcela">Parcele em até 12x</p></div>
-<div class="card"><h3>Ortodontia</h3><p>Aparelhos convencionais e alinhadores transparentes, para adolescentes e adultos.</p><p class="parcela">Manutenção mensal acessível</p></div>
-<div class="card"><h3>Clareamento e estética</h3><p>Clareamento, facetas e restaurações com resultado natural.</p><p class="parcela">Avaliação estética gratuita</p></div>
-<div class="card"><h3>Odontopediatria</h3><p>Atendimento lúdico para crianças, sem trauma e com os pais junto.</p><p class="parcela">Primeira visita adaptativa</p></div>
+<div class="card"><div style="font-size:1.9rem">🦷</div><h3>Implantes dentários</h3><p>Planejamento digital e cirurgia guiada para uma recuperação mais rápida.</p><p class="parcela">Parcele em até 12x</p></div>
+<div class="card"><div style="font-size:1.9rem">😁</div><h3>Ortodontia</h3><p>Aparelhos convencionais e alinhadores transparentes, para adolescentes e adultos.</p><p class="parcela">Manutenção mensal acessível</p></div>
+<div class="card"><div style="font-size:1.9rem">✨</div><h3>Clareamento e estética</h3><p>Clareamento, facetas e restaurações com resultado natural.</p><p class="parcela">Avaliação estética gratuita</p></div>
+<div class="card"><div style="font-size:1.9rem">🧒</div><h3>Odontopediatria</h3><p>Atendimento lúdico para crianças, sem trauma e com os pais junto.</p><p class="parcela">Primeira visita adaptativa</p></div>
 </div></div></section>
 
 <section style="background:#e6f6fb" id="diferenciais"><div class="wrap">

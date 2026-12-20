@@ -4,10 +4,10 @@
 <style>
 *{box-sizing:border-box}body{font-family:'Segoe UI',system-ui,sans-serif;margin:0;color:#14201a;background:#f4fbf6;line-height:1.6}
 .exemplo{background:#fff3cd;color:#664d03;text-align:center;padding:10px;font-size:.9rem}
-header{background:linear-gradient(150deg,#06231a,#0d5c3f 60%,#127a52);color:#fff;padding:76px 20px 64px}
+header{background:linear-gradient(150deg,#06231a,#0d5c3f 60%,#127a52);clip-path:polygon(0 0,100% 0,100% calc(100% - 46px),0 100%);padding-bottom:110px;color:#fff;padding:76px 20px 64px}
 .wrap{max-width:1020px;margin:auto;padding:0 20px}
 .selo{display:inline-block;background:#8dff6a;color:#0d3b2e;font-weight:800;border-radius:999px;padding:6px 18px;font-size:.85rem;text-transform:uppercase;letter-spacing:.05em}
-h1{font-size:2.9rem;line-height:1.1;margin:20px 0 14px;text-transform:uppercase}h1 span{color:#8dff6a}
+h1{font-style:italic;letter-spacing:-.01em;font-size:3.1rem;line-height:1.1;margin:20px 0 14px;text-transform:uppercase}h1 span{color:#8dff6a}
 header p{color:#d6f5e3;max-width:620px;font-size:1.1rem}
 .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px;align-items:center}
 .btn{display:inline-block;padding:16px 34px;border-radius:999px;font-weight:800;text-decoration:none}
@@ -17,11 +17,11 @@ header p{color:#d6f5e3;max-width:620px;font-size:1.1rem}
 section{padding:64px 0}h2{color:#0d3b2e;font-size:2rem;margin:0 0 8px;text-transform:uppercase}
 .sub{color:#4c6357;max-width:680px}
 .resultados{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:34px}
-.res{background:#0d3b2e;color:#d6f5e3;border-radius:16px;padding:28px}.res b{color:#8dff6a;font-size:2rem;display:block}
+.res{transform:rotate(-.8deg);background:linear-gradient(160deg,#0d3b2e,#0a2e22);color:#d6f5e3;border-radius:16px;padding:28px}.res b{color:#8dff6a;font-size:2rem;display:block}
 .res span{font-weight:700;color:#fff}
 .planos{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;margin-top:34px}
 .plano{background:#fff;border-radius:18px;padding:30px;box-shadow:0 8px 28px rgba(13,59,46,.10)}
-.plano.destaque{border:3px solid #127a52;position:relative}
+.plano.destaque{border:3px solid #127a52;position:relative;transform:translateY(-10px) rotate(-.6deg);background:linear-gradient(170deg,#ffffff,#eafff1)}
 .tag{position:absolute;top:-14px;left:24px;background:#127a52;color:#fff;font-size:.8rem;font-weight:800;padding:4px 14px;border-radius:999px}
 .preco{font-size:2.1rem;font-weight:800;color:#127a52}.preco small{font-size:.95rem;color:#4c6357}
 .plano ul{padding-left:20px;color:#33463c}
@@ -38,19 +38,20 @@ footer{background:#04170f;color:#7fae97;text-align:center;padding:28px;font-size
 <h1>Seu corpo muda quando <span>o treino é feito pra você</span></h1>
 <p>Emagrecimento, hipertrofia ou volta aos treinos com acompanhamento de perto, na academia ou na orla. Sem treino genérico de aplicativo.</p>
 <div class="cta"><a class="btn btn-verde" href="#contato">Quero minha aula gratuita</a><span class="urgencia">Restam 4 vagas presenciais neste mês</span></div>
-<div class="prova"><div><b>+200</b>alunos acompanhados</div><div><b>8 anos</b>de experiência</div><div><b>CREF</b>registrado</div></div>
+<svg viewBox="0 0 600 70" style="width:100%;max-width:640px;margin-top:34px" aria-hidden="true">
+<polyline points="0,35 120,35 150,12 180,58 205,35 320,35 350,6 385,64 410,35 600,35" fill="none" stroke="#8dff6a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></svg><div class="prova"><div><b>+200</b>alunos acompanhados</div><div><b>8 anos</b>de experiência</div><div><b>CREF</b>registrado</div></div>
 </div></header>
 
 <section><div class="wrap">
 <h2>Resultados de quem treinou comigo</h2><p class="sub">Evolução medida com avaliação física mensal, foto e carga. Nada de promessa milagrosa: constância com método.</p>
 <div class="resultados">
-<div class="res"><b>-14 kg</b><span>Juliana, 34 anos</span><br>em 6 meses, treino 3x por semana</div>
+<div class="res"><b>-14 kg</b><span>Juliana, 34 anos</span><br>em 6 meses, treino 3x por semana<svg viewBox="0 0 220 14" style="width:100%;margin-top:14px"><rect width="220" height="14" rx="7" fill="rgba(255,255,255,.15)"/><rect width="202" height="14" rx="7" fill="#8dff6a"/></svg><svg viewBox="0 0 220 14" style="width:100%;margin-top:14px"><rect width="220" height="14" rx="7" fill="rgba(255,255,255,.15)"/><rect width="171" height="14" rx="7" fill="#8dff6a"/></svg><svg viewBox="0 0 220 14" style="width:100%;margin-top:14px"><rect width="220" height="14" rx="7" fill="rgba(255,255,255,.15)"/><rect width="187" height="14" rx="7" fill="#8dff6a"/></svg></div>
 <div class="res"><b>+5 kg de massa</b><span>Pedro, 27 anos</span><br>em 5 meses, foco em hipertrofia</div>
-<div class="res"><b>Primeiros 10 km</b><span>Marcos, 45 anos</span><br>corrida na orla após 4 meses</div>
+<div class="res"><b>Primeiros 10 km</b><span>Marcos, 45 anos</span><br>corrida na orla após 4 meses<svg viewBox="0 0 220 14" style="width:100%;margin-top:14px"><rect width="220" height="14" rx="7" fill="rgba(255,255,255,.15)"/><rect width="187" height="14" rx="7" fill="#8dff6a"/></svg></div>
 </div></div></section>
 
 <section style="background:#e6f5ec" id="planos"><div class="wrap">
-<h2>Planos</h2><p class="sub">Sem taxa de matrícula e sem fidelidade. Pausa em viagem ou doença, sem perder o mês.</p>
+<h2><svg viewBox="0 0 120 40" style="width:110px;vertical-align:middle" aria-hidden="true"><g fill="#127a52"><rect x="6" y="10" width="10" height="20" rx="3"/><rect x="20" y="5" width="10" height="30" rx="3"/><rect x="90" y="5" width="10" height="30" rx="3"/><rect x="104" y="10" width="10" height="20" rx="3"/><rect x="30" y="16" width="60" height="8" rx="4"/></g></svg> Planos</h2><p class="sub">Sem taxa de matrícula e sem fidelidade. Pausa em viagem ou doença, sem perder o mês.</p>
 <div class="planos">
 <div class="plano"><h3>Online</h3><div class="preco">R$ 149<small>/mês</small></div>
 <ul><li>Treino montado para seu objetivo</li><li>Vídeos de execução</li><li>Ajustes mensais pelo WhatsApp</li></ul>
