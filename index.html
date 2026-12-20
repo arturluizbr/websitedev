@@ -287,6 +287,16 @@ section::before{display:none}
 #trabalhos .rotulo,#servicos .rotulo{display:block}
 .comp h3 .em,.casa .em{display:none}
 @media(max-width:900px){.previa{height:230px}.previa iframe{transform:scale(.30)}}
+</style><style>
+/* P0: visível por padrão, âncoras, foco, prévia escalada */
+.revelar{opacity:1!important;transform:none!important}
+section[id]{scroll-margin-top:96px}
+:focus-visible{outline:3px solid #0b2a6b;outline-offset:3px}
+footer :focus-visible,header :focus-visible{outline-color:#ffd500}
+.previa{height:auto;aspect-ratio:16/10}
+.previa iframe{width:1600px;height:1000px;transform:scale(.34)}
+.trabalho:nth-child(1) .previa iframe,.trabalho:nth-child(4) .previa iframe{transform:scale(.46)}
+@media(max-width:900px){.previa iframe{transform:scale(.24)!important}}
 </style></head>
 <body>
 <nav><div class="wrap">
@@ -327,19 +337,19 @@ section::before{display:none}
 <h2>Cada área pede um site diferente. Veja com seus próprios olhos</h2>
 <p class="sub">São exemplos que criei para mostrar o estilo do trabalho, e faço para qualquer área. Dentro de cada um, meu avatar explica por que cada seção foi feita daquele jeito. Clique e navegue de verdade.</p>
 <div class="trabalhos">
-<a class="trabalho t-adv" href="portfolio/advocacia/"><span class="previa"><iframe src="portfolio/advocacia/" loading="lazy" tabindex="-1" title="Prévia do exemplo"></iframe></span><span class="emoji" style="display:none">⚖️</span>
+<a class="trabalho t-adv" href="portfolio/advocacia/"><span class="previa"><iframe src="portfolio/advocacia/" loading="lazy" tabindex="-1" aria-hidden="true" title="Prévia do exemplo de advocacia"></iframe></span><span class="emoji" style="display:none">⚖️</span>
 <small>Página pessoal · Advocacia</small><h3>Advogada trabalhista</h3>
 <p>Editorial jurídico, linguagem sem juridiquês e urgência do prazo prescricional, respeitando as regras da OAB.</p>
 <span class="ver">Ver exemplo →</span></a>
-<a class="trabalho t-per" href="portfolio/personal/"><span class="previa"><iframe src="portfolio/personal/" loading="lazy" tabindex="-1" title="Prévia do exemplo"></iframe></span><span class="emoji" style="display:none">🏋️</span>
+<a class="trabalho t-per" href="portfolio/personal/"><span class="previa"><iframe src="portfolio/personal/" loading="lazy" tabindex="-1" aria-hidden="true" title="Prévia do exemplo de personal trainer"></iframe></span><span class="emoji" style="display:none">🏋️</span>
 <small>Página pessoal · Fitness</small><h3>Personal trainer</h3>
 <p>Pôster esportivo escuro, resultados de alunos em destaque e aula gratuita como porta de entrada.</p>
 <span class="ver">Ver exemplo →</span></a>
-<a class="trabalho t-odo" href="portfolio/odontologia/"><span class="previa"><iframe src="portfolio/odontologia/" loading="lazy" tabindex="-1" title="Prévia do exemplo"></iframe></span><span class="emoji" style="display:none">🦷</span>
+<a class="trabalho t-odo" href="portfolio/odontologia/"><span class="previa"><iframe src="portfolio/odontologia/" loading="lazy" tabindex="-1" aria-hidden="true" title="Prévia do exemplo de odontologia"></iframe></span><span class="emoji" style="display:none">🦷</span>
 <small>Site institucional · Saúde</small><h3>Clínica odontológica</h3>
 <p>Organizado por tratamento, com convênios, equipe com CRO e agendamento em um toque.</p>
 <span class="ver">Ver exemplo →</span></a>
-<a class="trabalho t-res" href="portfolio/restaurante/"><span class="previa"><iframe src="portfolio/restaurante/" loading="lazy" tabindex="-1" title="Prévia do exemplo"></iframe></span><span class="emoji" style="display:none">🍽️</span>
+<a class="trabalho t-res" href="portfolio/restaurante/"><span class="previa"><iframe src="portfolio/restaurante/" loading="lazy" tabindex="-1" aria-hidden="true" title="Prévia do exemplo de restaurante"></iframe></span><span class="emoji" style="display:none">🍽️</span>
 <small>Site institucional · Alimentação</small><h3>Restaurante baiano</h3>
 <p>Menu impresso em quadro-negro, cardápio em texto com preços e reserva com urgência do fim de semana.</p>
 <span class="ver">Ver exemplo →</span></a>
