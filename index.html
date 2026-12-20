@@ -318,6 +318,43 @@ details[open] summary{color:var(--azul)}
 .privacidade-form{font-size:.9rem;color:#5b6b8c;margin-top:16px}
 .obrigatorio{color:#b3261e;font-weight:800}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style><style>
+/* CORRECOES 2026-12-20: previas, alinhamento, contraste e consistencia */
+section{padding:84px 0}
+section .wrap{padding-left:24px}
+#trabalhos .rotulo,#servicos .rotulo{position:static;writing-mode:horizontal-tb;transform:none;letter-spacing:.18em;margin-bottom:14px}
+#trabalhos::before,#processo::before{right:24px;top:22px;font-size:clamp(3.4rem,8vw,6.5rem);opacity:.4}
+.janela{transform:none;margin-right:0}
+h1:hover .marca{transform:none}
+/* trabalhos: grade regular, cantos consistentes, previa que preenche o cartao */
+.trabalhos{grid-template-columns:1fr 1fr;grid-auto-rows:auto;gap:28px;margin-top:44px}
+.trabalho,.trabalho:nth-child(2),.trabalho:nth-child(3),.trabalho:nth-child(4){border-radius:26px;grid-column:auto;grid-row:auto;min-height:0}
+.previa{aspect-ratio:16/10;height:auto;background:#e9edf5}
+.previa iframe{width:1280px;height:800px;transform:scale(.4);transform-origin:top left}
+/* servicos: cartoes iguais, contraste do preco */
+.servico,.servico:nth-child(even){margin-left:0;border-radius:26px}
+.servico .preco small{color:#33415e;font-size:.95rem}
+.servico:nth-child(even) .preco small{color:#dbe6ff}
+/* processo: sem escada, sem vazio embaixo */
+.processo{margin-top:48px}
+.etapa,.etapa:nth-child(even){transform:none}
+.etapa:hover,.etapa:nth-child(even):hover{transform:translateY(-4px)}
+/* comparativo, casa, formulario e sobre: retos, mesmo raio */
+.comparativo{gap:24px}
+.comp.ruim,.comp.bom{clip-path:none;transform:none;border-radius:26px}
+.casa{clip-path:none;transform:none;border-radius:26px}
+form{transform:none;border-radius:26px}
+.sobre img{transform:none;border-radius:26px}
+.sobre img:hover{transform:scale(1.02)}
+/* faq: hover legivel, sem inclinacao ao abrir */
+details summary:hover{color:#0b2a6b;text-decoration:underline;text-underline-offset:4px}
+#faq details[open]{transform:none}
+@media(max-width:900px){
+ .trabalhos{grid-template-columns:1fr}
+ .processo{grid-template-columns:1fr 1fr}
+ section{padding:64px 0}
+}
+@media(max-width:560px){.processo{grid-template-columns:1fr}.casa{padding:40px 26px}form{padding:28px 22px}}
 </style></head>
 <body>
 <a class="skip" href="#trabalhos">Pular para os trabalhos</a>
@@ -330,7 +367,7 @@ details[open] summary{color:var(--azul)}
 <div class="hero">
 <div>
 <span class="disponivel"><i></i> Agenda aberta para novos projetos</span>
-<h1>Seu negócio merece um site <span class="risco">único</span>, não um modelo <span class="marca">igual ao do concorrente</span></h1>
+<h1 aria-label="Seu negócio merece um site único, não um modelo igual ao do concorrente">Seu negócio merece um site <span class="risco">único</span>, não um modelo <span class="marca">igual ao do concorrente</span></h1>
 <p>Eu crio sites institucionais e páginas pessoais com a identidade e a estratégia da sua área: rápidos, bonitos no celular e feitos para o cliente te chamar. Atendimento online para todo o Brasil, de Salvador para onde você estiver.</p>
 <div class="botoes">
 <a class="btn btn-amarelo" href="#orcamento">Pedir orçamento</a>
@@ -359,19 +396,19 @@ details[open] summary{color:var(--azul)}
 <h2>Cada área pede um site diferente. Veja com seus próprios olhos</h2>
 <p class="sub">São exemplos que criei para mostrar o estilo do trabalho, e faço para qualquer área. Dentro de cada um, meu avatar explica por que cada seção foi feita daquele jeito. Clique e navegue de verdade.</p>
 <div class="trabalhos">
-<a class="trabalho t-adv" href="portfolio/advocacia/"><span class="previa"><iframe src="portfolio/advocacia/" loading="lazy" tabindex="-1" aria-hidden="true" title="Prévia do exemplo de advocacia"></iframe></span><span class="emoji" style="display:none"></span>
+<a class="trabalho t-adv" href="portfolio/advocacia/"><span class="previa"><iframe src="portfolio/advocacia/" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true" title="Prévia do exemplo de advocacia"></iframe></span><span class="emoji" style="display:none"></span>
 <small>Página pessoal · Advocacia</small><h3>Advogada trabalhista</h3>
 <p>Editorial jurídico, linguagem sem juridiquês e urgência do prazo prescricional, respeitando as regras da OAB.</p>
 <span class="ver">Ver exemplo →</span></a>
-<a class="trabalho t-per" href="portfolio/personal/"><span class="previa"><iframe src="portfolio/personal/" loading="lazy" tabindex="-1" aria-hidden="true" title="Prévia do exemplo de personal trainer"></iframe></span><span class="emoji" style="display:none"></span>
+<a class="trabalho t-per" href="portfolio/personal/"><span class="previa"><iframe src="portfolio/personal/" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true" title="Prévia do exemplo de personal trainer"></iframe></span><span class="emoji" style="display:none"></span>
 <small>Página pessoal · Fitness</small><h3>Personal trainer</h3>
 <p>Pôster esportivo escuro, resultados de alunos em destaque e aula gratuita como porta de entrada.</p>
 <span class="ver">Ver exemplo →</span></a>
-<a class="trabalho t-odo" href="portfolio/odontologia/"><span class="previa"><iframe src="portfolio/odontologia/" loading="lazy" tabindex="-1" aria-hidden="true" title="Prévia do exemplo de odontologia"></iframe></span><span class="emoji" style="display:none"></span>
+<a class="trabalho t-odo" href="portfolio/odontologia/"><span class="previa"><iframe src="portfolio/odontologia/" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true" title="Prévia do exemplo de odontologia"></iframe></span><span class="emoji" style="display:none"></span>
 <small>Site institucional · Saúde</small><h3>Clínica odontológica</h3>
 <p>Organizado por tratamento, com convênios, equipe com CRO e agendamento em um toque.</p>
 <span class="ver">Ver exemplo →</span></a>
-<a class="trabalho t-res" href="portfolio/restaurante/"><span class="previa"><iframe src="portfolio/restaurante/" loading="lazy" tabindex="-1" aria-hidden="true" title="Prévia do exemplo de restaurante"></iframe></span><span class="emoji" style="display:none"></span>
+<a class="trabalho t-res" href="portfolio/restaurante/"><span class="previa"><iframe src="portfolio/restaurante/" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true" title="Prévia do exemplo de restaurante"></iframe></span><span class="emoji" style="display:none"></span>
 <small>Site institucional · Alimentação</small><h3>Restaurante baiano</h3>
 <p>Menu impresso em quadro-negro, cardápio em texto com preços e reserva com urgência do fim de semana.</p>
 <span class="ver">Ver exemplo →</span></a>
@@ -387,12 +424,12 @@ details[open] summary{color:var(--azul)}
 <div><h3>Página pessoal / Landing page</h3>
 <p>Uma página única e completa para apresentar você, seu serviço ou sua campanha, com a estratégia da sua área para transformar visita em contato.</p>
 <ul><li>1 página completa e responsiva</li><li>Formulário de contato por e-mail</li><li>Botão de WhatsApp, se quiser</li><li>Entrega em até 2 semanas</li></ul></div>
-<div class="preco"><small>a partir de</small><b>R$ 800</b><br><a class="preco-cta" href="#orcamento" data-paginas="1 página, a partir de R$ 800">Pedir este pacote</a></div></div>
+<div class="preco"><small>a partir de</small><b>R$ 800</b><br><a class="preco-cta" href="#orcamento" data-paginas="1 página, a partir de R$ 800" data-objetivo="Página única de divulgação">Pedir este pacote</a></div></div>
 <div class="servico"><div class="n">/02</div>
 <div><h3>Site institucional</h3>
 <p>Para empresas e profissionais que querem presença completa na internet, com estrutura pensada para o seu ramo, não um modelo genérico.</p>
 <ul><li>Até 5 páginas</li><li>Formulário de contato por e-mail</li><li>Bonito no celular e no computador</li><li>Entrega em até 2 semanas</li></ul></div>
-<div class="preco"><small>a partir de</small><b>R$ 1.800</b><br><a class="preco-cta" href="#orcamento" data-paginas="Até 5 páginas, a partir de R$ 1.800">Pedir este pacote</a></div></div>
+<div class="preco"><small>a partir de</small><b>R$ 1.800</b><br><a class="preco-cta" href="#orcamento" data-paginas="Até 5 páginas, a partir de R$ 1.800" data-objetivo="Site da minha empresa/negócio">Pedir este pacote</a></div></div>
 </div>
 <p class="sub" style="margin-top:30px">Pagamento: <strong>50% de entrada e 50% na entrega</strong>. Precisa de mais páginas ou algo diferente? Me chama que eu avalio e te passo o orçamento fechado antes de qualquer compromisso.</p>
 </div></section>
@@ -452,9 +489,9 @@ details[open] summary{color:var(--azul)}
 <p>Muita gente trava nessa parte, então vamos simplificar. Esses custos são pagos direto às fornecedoras, <strong>no seu nome</strong>, e eu oriento a contratação sem custo extra.</p>
 </div>
 <div class="itens">
-<div><b> O domínio é o endereço</b><br>O nome que as pessoas digitam para te encontrar, cerca de R$ 40 por ano.</div>
-<div><b>🌱 A hospedagem é o terreno</b><br>Onde a casa fica construída, a partir de uns R$ 15 a 30 por mês.</div>
-<div><b>🎨 O site é a casa</b><br>É o que eu construo para você, do seu jeito, e fica sendo seu.</div>
+<div><b>O domínio é o endereço</b><br>O nome que as pessoas digitam para te encontrar, cerca de R$ 40 por ano.</div>
+<div><b>A hospedagem é o terreno</b><br>Onde a casa fica construída, a partir de uns R$ 15 a 30 por mês.</div>
+<div><b>O site é a casa</b><br>É o que eu construo para você, do seu jeito, e fica sendo seu.</div>
 </div>
 </div>
 </div></section>
@@ -476,9 +513,9 @@ details[open] summary{color:var(--azul)}
 <h2>Vamos tirar seu site do papel?</h2>
 <p class="sub">Preencha o formulário e sua mensagem chega direto no meu e-mail. Respondo com o orçamento fechado e o prazo, sem compromisso.</p>
 <div class="garantias">
-<div><span></span><span><b>Orçamento fechado antes de começar</b><br>Você sabe exatamente quanto vai investir.</span></div>
-<div><span></span><span><b>Design único para a sua área</b><br>Nada de modelo igual ao do concorrente.</span></div>
-<div><span></span><span><b>Atendimento direto comigo</b><br>Sem intermediário e sem mensalidade escondida.</span></div>
+<div><span><b>Orçamento fechado antes de começar</b><br>Você sabe exatamente quanto vai investir.</span></div>
+<div><span><b>Design único para a sua área</b><br>Nada de modelo igual ao do concorrente.</span></div>
+<div><span><b>Atendimento direto comigo</b><br>Sem intermediário e sem mensalidade escondida.</span></div>
 </div>
 </div>
 <form action="https://api.web3forms.com/submit" method="POST">
@@ -492,14 +529,14 @@ details[open] summary{color:var(--azul)}
 <label for="contato">Seu e-mail ou WhatsApp <span class="obrigatorio" aria-hidden="true">*</span></label>
 <input id="contato" name="Contato" aria-describedby="ajuda-contato" placeholder="voce@email.com ou (71) 99999-9999" required>
 <p class="ajuda-form" id="ajuda-contato">É por aqui que respondo ao pedido. Se for WhatsApp, inclua o DDD.</p>
-<label for="objetivo">Qual o objetivo do site?</label>
-<select id="objetivo" name="Objetivo"><option value="" selected disabled>Selecione…</option>
+<label for="objetivo">Qual o objetivo do site? <span class="obrigatorio" aria-hidden="true">*</span></label>
+<select id="objetivo" name="Objetivo" required><option value="" selected disabled>Selecione…</option>
 <option>Página pessoal / portfólio</option>
 <option>Site da minha empresa/negócio</option>
 <option>Página única de divulgação</option>
 </select>
-<label for="paginas">Quantas páginas?</label>
-<select id="paginas" name="Paginas"><option value="" selected disabled>Selecione…</option>
+<label for="paginas">Quantas páginas? <span class="obrigatorio" aria-hidden="true">*</span></label>
+<select id="paginas" name="Paginas" required><option value="" selected disabled>Selecione…</option>
 <option>1 página, a partir de R$ 800</option>
 <option>Até 5 páginas, a partir de R$ 1.800</option>
 <option>Mais de 5, sob avaliação</option>
@@ -526,46 +563,44 @@ details[open] summary{color:var(--azul)}
 </div></section>
 
 <footer><div class="wrap">
-<div class="grande">Seu próximo cliente está<br>procurando você <span>agora</span></div>
+<div class="grande" aria-label="Seu próximo cliente está procurando você agora">Seu próximo cliente está<br>procurando você <span>agora</span></div>
 <div class="botoes">
 <a class="btn btn-amarelo" href="#orcamento">Pedir orçamento</a>
 <a class="btn btn-borda" href="https://www.facebook.com/arturoliveirasites" target="_blank" rel="noopener">Falar no Facebook</a>
 </div>
-<div class="base"><strong style="color:#fff">Artur Oliveira Criação de Sites</strong> · Salvador, BA · Atendimento online para todo o Brasil · <a href="mailto:contato@arturluiz.com" style="color:#ffd500">contato@arturluiz.com</a></div>
+<div class="base">© 2026 <strong style="color:#fff">Artur Oliveira Criação de Sites</strong> · Salvador, BA · Atendimento online para todo o Brasil · <a href="mailto:contato@arturluiz.com" style="color:#ffd500">contato@arturluiz.com</a></div>
 </div></footer>
 <div id="progresso"></div>
 <script>
 (function(){
-var reduzido=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-var brilho=document.getElementById('brilho'), prog=document.getElementById('progresso');
-var mx=innerWidth/2,my=innerHeight/2,bx=mx,by=my;
-addEventListener('mousemove',function(e){mx=e.clientX;my=e.clientY;brilho.style.opacity=1;},{passive:true});
-(function anima(){bx+=(mx-bx)*.08;by+=(my-by)*.08;brilho.style.left=bx+'px';brilho.style.top=by+'px';requestAnimationFrame(anima);})();
-addEventListener('scroll',function(){var h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';},{passive:true});
-if(reduzido)return;
-// inclinação 3D seguindo o mouse
-document.querySelectorAll('.trabalho,.comp,.janela').forEach(function(el){
- var base=el.classList.contains('janela')?'rotate(3deg) translateY(38px)':'';
- el.addEventListener('mousemove',function(e){
-  var r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
-  el.style.setProperty('--mx',(x*100)+'%');el.style.setProperty('--my',(y*100)+'%');
-  el.style.transform=base+' perspective(900px) rotateX('+((0.5-y)*7)+'deg) rotateY('+((x-0.5)*9)+'deg) translateY(-4px)';
+var prog=document.getElementById('progresso');
+addEventListener('scroll',function(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;prog.style.width=(max>0?h.scrollTop/max*100:0)+'%';},{passive:true});
+// previa viva: escala o iframe para preencher exatamente o cartao, sem vazio nem corte
+function escalaPrevias(){
+ document.querySelectorAll('.previa').forEach(function(box){
+  var f=box.querySelector('iframe');if(!f)return;
+  f.style.transform='scale('+(box.clientWidth/1280)+')';
  });
- el.addEventListener('mouseleave',function(){el.style.transform=base;});
-});
-// botões magnéticos
-document.querySelectorAll('.btn').forEach(function(el){
- el.addEventListener('mousemove',function(e){
-  var r=el.getBoundingClientRect();
-  el.style.transform='translate('+((e.clientX-r.left-r.width/2)*.18)+'px,'+((e.clientY-r.top-r.height/2)*.28)+'px)';
+}
+escalaPrevias();
+addEventListener('resize',escalaPrevias);
+// dentro da previa: sem barra de rolagem e sem elementos flutuantes do exemplo
+document.querySelectorAll('.previa iframe').forEach(function(f){
+ f.addEventListener('load',function(){
+  try{
+   var d=f.contentDocument;if(!d)return;
+   var st=d.createElement('style');
+   st.textContent='html,body{overflow:hidden!important;scrollbar-width:none}::-webkit-scrollbar{display:none}';
+   d.head.appendChild(st);
+   d.querySelectorAll('body *').forEach(function(el){
+    var cs=d.defaultView.getComputedStyle(el);
+    if(cs.position==='fixed'){
+     var r=el.getBoundingClientRect();
+     if(r.top>d.defaultView.innerHeight*0.45) el.style.display='none';
+    }
+   });
+  }catch(e){}
  });
- el.addEventListener('mouseleave',function(){el.style.transform='';});
-});
-// paralaxe suave no topo
-var hero=document.querySelector('header'), janela=document.querySelector('.janela');
-hero.addEventListener('mousemove',function(e){
- var x=(e.clientX/innerWidth-.5),y=(e.clientY/innerHeight-.5);
- janela.style.translate=(x*-14)+'px '+(y*-10)+'px';
 });
 })();
 </script>
@@ -586,6 +621,8 @@ document.querySelectorAll('[data-paginas]').forEach(function(a){
   a.addEventListener('click',function(){
     var s=document.getElementById('paginas');
     if(s) s.value=a.getAttribute('data-paginas');
+    var o=document.getElementById('objetivo');
+    if(o&&a.getAttribute('data-objetivo')) o.value=a.getAttribute('data-objetivo');
   });
 });
 </script>
