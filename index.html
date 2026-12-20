@@ -200,6 +200,29 @@ footer .grande{font-size:clamp(2.6rem,7.5vw,5.4rem)}
  .sobre,.orcamento{grid-template-columns:1fr}
  .comp.ruim{border-radius:30px 30px 0 0;transform:none}.comp.bom{border-radius:0 0 30px 30px}
 }
+</style><style>
+/* INTERAÇÃO: mouse, paralaxe e movimento */
+#brilho{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:1;background:radial-gradient(circle,rgba(255,213,0,.20),transparent 65%);transform:translate(-50%,-50%);transition:opacity .3s;opacity:0}
+#progresso{position:fixed;top:0;left:0;height:4px;background:var(--amarelo);z-index:80;width:0}
+.trabalho,.servico,.comp,.etapa,.janela{transform-style:preserve-3d;transition:transform .25s ease,box-shadow .25s ease}
+.trabalho::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.28),transparent 55%);opacity:0;transition:opacity .25s;pointer-events:none}
+.trabalho:hover::before{opacity:1}
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;left:-80%;width:55%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);transition:left .5s}
+.btn:hover::after{left:130%}
+nav a{position:relative}
+nav a:not(.cta)::after{content:"";position:absolute;left:0;bottom:-5px;height:2px;width:0;background:var(--amarelo);transition:width .25s}
+nav a:not(.cta):hover::after{width:100%}
+h1 .marca{display:inline-block;transition:transform .3s}
+h1:hover .marca{transform:rotate(-2deg) scale(1.04)}
+.areas span{transition:transform .18s,background .18s,border-color .18s;cursor:default}
+.areas span:hover{transform:translateY(-4px) rotate(-1.5deg)}
+details summary{transition:color .2s}
+details summary:hover{color:#b89100}
+.sobre img{transition:transform .4s}
+.sobre img:hover{transform:rotate(0deg) scale(1.03)}
+@media(hover:none){#brilho{display:none}}
+@media(prefers-reduced-motion:reduce){#brilho{display:none}}
 </style></head>
 <body>
 <nav><div class="wrap">
@@ -412,6 +435,42 @@ footer .grande{font-size:clamp(2.6rem,7.5vw,5.4rem)}
 </div>
 <div class="base"><strong style="color:#fff">Artur Oliveira Criação de Sites</strong> · Salvador, BA · Atendimento online para todo o Brasil</div>
 </div></footer>
+<div id="brilho"></div><div id="progresso"></div>
+<script>
+(function(){
+var reduzido=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var brilho=document.getElementById('brilho'), prog=document.getElementById('progresso');
+var mx=innerWidth/2,my=innerHeight/2,bx=mx,by=my;
+addEventListener('mousemove',function(e){mx=e.clientX;my=e.clientY;brilho.style.opacity=1;},{passive:true});
+(function anima(){bx+=(mx-bx)*.08;by+=(my-by)*.08;brilho.style.left=bx+'px';brilho.style.top=by+'px';requestAnimationFrame(anima);})();
+addEventListener('scroll',function(){var h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';},{passive:true});
+if(reduzido)return;
+// inclinação 3D seguindo o mouse
+document.querySelectorAll('.trabalho,.comp,.janela').forEach(function(el){
+ var base=el.classList.contains('janela')?'rotate(3deg) translateY(38px)':'';
+ el.addEventListener('mousemove',function(e){
+  var r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+  el.style.setProperty('--mx',(x*100)+'%');el.style.setProperty('--my',(y*100)+'%');
+  el.style.transform=base+' perspective(900px) rotateX('+((0.5-y)*7)+'deg) rotateY('+((x-0.5)*9)+'deg) translateY(-4px)';
+ });
+ el.addEventListener('mouseleave',function(){el.style.transform=base;});
+});
+// botões magnéticos
+document.querySelectorAll('.btn').forEach(function(el){
+ el.addEventListener('mousemove',function(e){
+  var r=el.getBoundingClientRect();
+  el.style.transform='translate('+((e.clientX-r.left-r.width/2)*.18)+'px,'+((e.clientY-r.top-r.height/2)*.28)+'px)';
+ });
+ el.addEventListener('mouseleave',function(){el.style.transform='';});
+});
+// paralaxe suave no topo
+var hero=document.querySelector('header'), janela=document.querySelector('.janela');
+hero.addEventListener('mousemove',function(e){
+ var x=(e.clientX/innerWidth-.5),y=(e.clientY/innerHeight-.5);
+ janela.style.translate=(x*-14)+'px '+(y*-10)+'px';
+});
+})();
+</script>
 <button id="topo" aria-label="Voltar ao topo" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
 <script>
 (function(){
